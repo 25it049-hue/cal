@@ -1,0 +1,3 @@
+C:/Users/kavis/CLionProjects/untitled cgpa/cmake-build-debug/CMakeFiles/untitled_cgpa.dir
+C:/Users/kavis/CLionProjects/untitled cgpa/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/kavis/CLionProjects/untitled cgpa/cmake-build-debug/CMakeFiles/rebuild_cache.dir
